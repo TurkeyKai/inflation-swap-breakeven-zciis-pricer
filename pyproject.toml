@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "inflation-swap-breakeven-zciis-pricer"
+version = "1.0.0"
+description = "Zero-dependency Zero-Coupon Inflation Swap (ZCIIS), Year-on-Year Inflation Swap, TIPS Real Yield & IE01 Engine with local LM Studio brief"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "Kai Teng"}]
+dependencies = []
+
+[project.scripts]
+inflation-swap-breakeven-zciis-pricer = "inflation_swap.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
